@@ -1,0 +1,3 @@
+header
+<? x = 3; loop(x, printf("line %d\n", x); x -= 1;); ?>
+footer <? printf("%s", "q"); ?>

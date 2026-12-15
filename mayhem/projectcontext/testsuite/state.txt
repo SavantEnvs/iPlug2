@@ -1,0 +1,14 @@
+<PROJECT 0.1 "x"
+  NAME "my track" 1.5 -3 0x10
+  <BIN
+    AQIDBAUGBwg=
+  >
+  <TEXT
+    |line one
+    |line two
+  >
+  <SKIP a
+    <NESTED
+    >
+  >
+>

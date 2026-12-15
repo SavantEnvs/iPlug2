@@ -1,0 +1,1 @@
+<?xml version="1.0"?><!DOCTYPE r [<!ENTITY e "x">]><r a="1" b='&amp;&lt;'><c>t&#65;<![CDATA[<z>]]></c><d/><?pi x?></r>

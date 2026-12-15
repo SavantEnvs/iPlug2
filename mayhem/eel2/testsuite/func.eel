@@ -1,0 +1,1 @@
+function f(a b) local(t) ( t = a*b; t > 10 ? t : -t; ); x = f(3, 5) | 0; str = "abc"; z = 0x1F ~ 3;

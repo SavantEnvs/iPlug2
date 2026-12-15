@@ -1,0 +1,6 @@
+# .dockerignore for the commit-image build: the full repo (incl. .git) goes into the image; only
+# local build output of mayhem/build.sh is left out (upstream tracks some .o/.so files, so no
+# extension patterns here).
+mayhem/out/
+.DS_Store
+*.swp

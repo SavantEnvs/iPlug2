@@ -1,0 +1,11 @@
+project: savantenvs/iPlug2
+target: lice-gif
+
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/fuzz_lice_gif
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lice-gif/testsuite
